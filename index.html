@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TR.PRO.COM — Real football tournaments: leagues, knockout cups, fixtures, results and standings.">
+  <meta name="theme-color" content="#0F165A">
+  <title>TR.PRO.COM — Real Football Tournaments</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">TR<span>.PRO</span>.COM</a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#tournaments">Tournaments</a>
+        <a href="#standings">Standings</a>
+        <a href="#fixtures">Fixtures</a>
+        <a href="#teams">Teams</a>
+        <a href="#how">How It Works</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      <a class="btn btn-small" href="#tournaments">Register Team</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="hero-badge">● SEASON 2026 LIVE NOW</span>
+        <h1>REAL FOOTBALL.<br>REAL TOURNAMENTS.</h1>
+        <p class="hero-tagline">আসল ফুটবল, আসল লড়াই — লিগ, নকআউট কাপ আর হেড-টু-হেড চ্যালেঞ্জ, সব এক জায়গায়।</p>
+        <p class="hero-sub">Register your team, play the fixtures, climb the table and lift the trophy.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tournaments">Explore Tournaments</a>
+          <a class="btn btn-outline" href="#how">Register Team</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>3</strong><span>Tournaments</span></div>
+          <div class="stat"><strong>8</strong><span>Teams</span></div>
+          <div class="stat"><strong>15</strong><span>Fixtures</span></div>
+          <div class="stat"><strong>৳75,000</strong><span>Prize Pool</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOURNAMENTS -->
+    <section class="section" id="tournaments">
+      <div class="container">
+        <h2 class="section-title">Tournaments</h2>
+        <p class="section-sub">Leagues and knockout cups — pick your arena.</p>
+        <div class="card-grid" id="tournamentCards"><!-- rendered by app.js --></div>
+      </div>
+    </section>
+
+    <!-- STANDINGS -->
+    <section class="section section-alt" id="standings">
+      <div class="container">
+        <h2 class="section-title">Standings</h2>
+        <p class="section-sub">TR Pro League 2026 — points auto-computed from results. Win 3 · Draw 1 · Loss 0.</p>
+        <div class="standings-grid">
+          <div class="standings-block">
+            <h3>Group A</h3>
+            <table class="standings-table">
+              <thead><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>PTS</th></tr></thead>
+              <tbody id="standingsA"></tbody>
+            </table>
+          </div>
+          <div class="standings-block">
+            <h3>Group B</h3>
+            <table class="standings-table">
+              <thead><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GF</th><th>GA</th><th>GD</th><th>PTS</th></tr></thead>
+              <tbody id="standingsB"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIXTURES -->
+    <section class="section" id="fixtures">
+      <div class="container">
+        <h2 class="section-title">Fixtures &amp; Results</h2>
+        <p class="section-sub">TR Pro League 2026 — group stage and knockout rounds.</p>
+        <div class="tabs" id="fixtureTabs">
+          <button class="tab active" data-filter="all">All</button>
+          <button class="tab" data-filter="upcoming">Upcoming</button>
+          <button class="tab" data-filter="results">Results</button>
+        </div>
+        <div class="fixture-list" id="fixtureList"><!-- rendered by app.js --></div>
+      </div>
+    </section>
+
+    <!-- TEAMS -->
+    <section class="section section-alt" id="teams">
+      <div class="container">
+        <h2 class="section-title">Teams</h2>
+        <p class="section-sub">8 clubs battling for the TR Pro League 2026 title.</p>
+        <div class="team-grid" id="teamGrid"><!-- rendered by app.js --></div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how">
+      <div class="container">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-sub">Three steps from kick-off to champion.</p>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3>Register</h3>
+            <p>Create your team, pick a tournament and confirm your slot. Registration is free — just bring your squad.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3>Play</h3>
+            <p>Fixtures are published on the schedule. Meet your opponent, play the match and report the result.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3>Win</h3>
+            <p>Climb the group table, survive the knockouts and lift the trophy — with the prize pool to match.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">TR<span>.PRO</span>.COM</div>
+      <p>Real football tournaments — leagues, knockout cups and head-to-head challenges.</p>
+      <p class="footer-note">© 2026 TR.PRO.COM · All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
